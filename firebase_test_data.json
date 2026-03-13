@@ -1,0 +1,24 @@
+{
+  "devices": {
+    "telefon_1": {
+      "name": "İsmail Telefon",
+      "lat": 37.559859,
+      "lng": 36.957854
+    },
+    "telefon_2": {
+      "name": "Melek Naz Telefon",
+      "lat": 37.57278,
+      "lng": 36.93368
+    },
+    "telefon_3": {
+      "name": "Öznur Telefon",
+      "lat": 37.53288,
+      "lng": 36.95139
+    },
+    "telefon_4": {
+      "name": "İkra Nur Telefon",
+      "lat": 37.5700,
+      "lng": 36.9100
+    }  
+  }
+}
